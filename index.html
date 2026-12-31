@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search a city to view current weather and a five-day forecast.">
+  <title>SkyCast | Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SkyCast home"><span class="brand-icon">S</span> SkyCast</a>
+      <span class="live-label"><span class="live-dot"></span> LIVE WEATHER</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR DAILY WEATHER COMPANION</p>
+      <h1>Find your forecast.<br><span>Plan your day.</span></h1>
+      <p class="subtitle">Get current conditions and a five-day outlook for any city.</p>
+
+      <form id="search-form" class="search-form" novalidate>
+        <label class="sr-only" for="city-input">Enter a city name</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="city-input" name="city" type="search" placeholder="Search city (e.g. Chennai)" autocomplete="off" maxlength="70">
+        <button id="search-button" type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite">Search for a city to see its weather.</p>
+    </section>
+
+    <section id="weather-content" class="weather-content" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURRENT CONDITIONS</p>
+          <h2 id="location-name">City</h2>
+          <p id="local-time" class="muted"></p>
+        </div>
+        <span class="today-tag">TODAY</span>
+      </div>
+
+      <article class="current-card">
+        <div class="current-main">
+          <div id="current-symbol" class="current-symbol" aria-hidden="true">☀</div>
+          <div>
+            <p id="current-description" class="condition">Clear sky</p>
+            <div class="temperature-line"><span id="current-temperature">--</span><span class="degree">°C</span></div>
+            <p class="feels-note">Current air temperature</p>
+          </div>
+        </div>
+        <div class="current-side">
+          <div class="metric">
+            <span class="metric-icon" aria-hidden="true">↗</span>
+            <div><span class="metric-label">Today's high</span><strong id="today-high">--°</strong></div>
+          </div>
+          <div class="metric">
+            <span class="metric-icon cool" aria-hidden="true">↘</span>
+            <div><span class="metric-label">Today's low</span><strong id="today-low">--°</strong></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="forecast-heading">
+        <div>
+          <p class="eyebrow">PLAN AHEAD</p>
+          <h2>5-day forecast</h2>
+        </div>
+        <span class="forecast-caption">Daily temperature range</span>
+      </div>
+      <div id="forecast-list" class="forecast-grid"></div>
+    </section>
+
+    <footer class="footer">
+      <span>Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span>
+      <span>Made for curious minds ☁</span>
+    </footer>
+  </main>
+</body>
+</html>
