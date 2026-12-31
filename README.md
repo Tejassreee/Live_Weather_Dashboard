@@ -1,72 +1,93 @@
 # Live Weather Dashboard with Fetch API
 
 ## Project Overview
-SkyCast is a responsive weather dashboard built with HTML, CSS, and JavaScript. Users can search for a city to view its current temperature, weather condition, and a five-day forecast. It uses the free Open-Meteo Geocoding and Forecast APIs, so no API key is required.
+
+Live Weather Dashboard is a responsive weather application developed using HTML, CSS, and JavaScript. It allows users to search for any city and view its current temperature, weather conditions, and five-day weather forecast.
+
+The application uses the free Open-Meteo API to retrieve real-time weather information without requiring an API key.
 
 ## Features
-- Search for cities around the world.
+
+- Search weather information by city name.
 - Display current temperature and weather conditions.
-- Show today's high and low temperatures.
-- Display a five-day forecast with weather symbols and daily high/low temperatures.
-- Loading, empty-input, city-not-found, API, and network error messages.
-- Remembers the last searched city using LocalStorage.
-- Responsive layout for desktop, tablet, and mobile screens.
-- Uses `fetch()` and `async/await` for API requests.
-- Uses `encodeURIComponent()` and checks `response.ok`.
-- Creates forecast elements dynamically with DOM methods and `textContent`.
-
-## APIs Used
-- Geocoding API: `https://geocoding-api.open-meteo.com/v1/search`
-- Forecast API: `https://api.open-meteo.com/v1/forecast`
-- Weather data provider: [Open-Meteo](https://open-meteo.com/)
-
-No API key is required for this project.
+- Show weather icons and descriptions.
+- Display five-day weather forecasts.
+- Show daily maximum and minimum temperatures.
+- Loading indicator while fetching weather data.
+- Input validation for empty city searches.
+- Friendly error messages for invalid cities and network issues.
+- Remember the last searched city using LocalStorage.
+- Responsive design for desktop, tablet, and mobile devices.
 
 ## Technologies Used
-- HTML5
-- CSS3
-- JavaScript (Fetch API, async/await, DOM manipulation)
-- Open-Meteo API
-- LocalStorage
+
+- HTML5 – Application structure.
+- CSS3 – Styling and responsive design.
+- JavaScript – Application functionality and DOM manipulation.
+- Fetch API – Retrieving weather information.
+- Async/Await – Handling asynchronous API requests.
+- Open-Meteo API – Weather and geocoding data.
+- LocalStorage – Remembering the last searched city.
+
+## APIs Used
+
+**Geocoding API**
+
+https://geocoding-api.open-meteo.com/v1/search
+
+**Weather Forecast API**
+
+https://api.open-meteo.com/v1/forecast
+
+No API key is required.
 
 ## Project Structure
+
 ```text
 Live-Weather-Dashboard/
+│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
 ```
 
-## How to Run Locally
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Install the **Live Server** extension if it is not already installed.
-4. Right-click `index.html` and select **Open with Live Server**.
-5. Enter a city name, such as Chennai, Pune, London, or Tokyo, and click Search.
+## How to Run the Project
 
-An internet connection is required because weather information is retrieved from the Open-Meteo APIs.
+1. Download or clone this GitHub repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension.
+4. Open `index.html`.
+5. Right-click and select Open with Live Server.
+6. Enter a city name in the search box.
+7. Click Search to view current weather and the five-day forecast.
+
+**Note:** An active internet connection is required to retrieve weather information from the API.
 
 ## Error Handling
-- Empty input: asks the user to enter a city name.
-- Very short input: asks for at least two characters.
-- Unknown city: displays a friendly city-not-found message.
-- API response errors: checks `response.ok` and displays a service error.
-- Network errors: catches fetch failures and displays a connection message.
-- Loading state: disables the Search button while the requests are running.
+
+- Empty input: Displays a message asking the user to enter a city name.
+- Invalid city: Displays a City not found message.
+- API errors: Checks the response status before processing JSON data.
+- Network errors: Displays a friendly network connection message.
+- Loading state: Disables the search button while weather data is being fetched.
 
 ## Learning Outcomes
-- Practiced asynchronous JavaScript using `fetch()` and `async/await`.
-- Learned to request and parse JSON data from APIs.
-- Used URL encoding for safe city searches.
-- Rendered API data dynamically with DOM methods.
-- Implemented loading, success, and error states.
-- Used LocalStorage to remember the last searched city.
+
+- Learned asynchronous JavaScript using Fetch API and Async/Await.
+- Practiced retrieving and parsing JSON data.
+- Learned dynamic DOM manipulation.
+- Implemented search input validation.
+- Practiced handling API and network errors.
+- Used LocalStorage to remember previous searches.
+- Created a responsive weather dashboard.
 
 ## Live Demo
-Add your deployed GitHub Pages URL here after publishing.
+
+Add your deployed GitHub Pages link here after successful deployment.
 
 ## Developer
+
 **Tejassree R R**
 
 - GitHub: https://github.com/Tejassreee
